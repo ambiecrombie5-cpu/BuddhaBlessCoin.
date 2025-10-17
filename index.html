@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuddhaBless Coin 🪷 | Peace. Karma. Gains.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #f9c74f;
+      --secondary: #f9844a;
+      --text: #2b2b2b;
+      --bg: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* NAVIGATION */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      padding: 15px 0;
+      z-index: 100;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--secondary);
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 140px 20px 100px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #2b2b2b;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+
+    h2 {
+      font-weight: 600;
+      font-size: 1.5rem;
+      margin-top: 10px;
+    }
+
+    p {
+      max-width: 700px;
+      margin: 20px auto;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .button {
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      color: white;
+      border-radius: 40px;
+      padding: 12px 35px;
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      margin-top: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    /* FLOATING COIN */
+    .coin {
+      width: 180px;
+      margin-top: 30px;
+      animation: float 4s ease-in-out infinite, glow 3s ease-in-out infinite alternate;
+      filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes glow {
+      from { filter: drop-shadow(0 0 10px gold); }
+      to { filter: drop-shadow(0 0 25px #ffdd80); }
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .content-box {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 25px;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 40px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .content-box:hover {
+      transform: scale(1.02);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.05);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    footer a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Smooth fade animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#tokenomics">Tokenomics</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#team">Team</a>
+  </nav>
+
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Buddha_Silhouette.svg/512px-Buddha_Silhouette.svg.png" alt="Buddha Coin" class="coin">
+    <h1>BuddhaBless Coin 🪷</h1>
+    <h2>Peace. Karma. Gains.</h2>
+    <p>
+      The memecoin of mindfulness — spreading good vibes, balance, and crypto karma across the blockchain.  
+      No greed. No chaos. Just peace, blessings, and maybe a moon or two. 🌕✨  
+      May your wallet be calm and your gains be wise.
+    </p>
+    <a href="#" class="button">Join the Blessing 🙏</a>
+  </header>
+
+  <section id="about" class="fade-in">
+    <div class="content-box">
+      <h2>🪷 About BuddhaBless Coin</h2>
+      <p>
+        Born from peace and powered by memes, BuddhaBless Coin brings enlightenment to the crypto world.  
+        It’s a coin for believers in balance — calm traders, mindful hodlers, and those who seek gains without greed.  
+        Each transaction spreads positive karma and supports the path to financial serenity.
+      </p>
+    </div>
+  </section>
+
+  <section id="tokenomics" class="fade-in">
+    <div class="content-box">
+      <h2>💰 Tokenomics</h2>
+      <ul>
+        <li>🔹 Total Supply: 1,000,000,000 $BUDDHA</li>
+        <li>🔹 50% Airdropped to Early Believers</li>
+        <li>🔹 25% for Community Rewards & Giveaways</li>
+        <li>🔹 15% for Development (and incense)</li>
+        <li>🔹 10% for Liquidity & Exchange Listings</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="roadmap" class="fade-in">
+    <div class="content-box">
+      <h2>🛣️ Roadmap to Enlightenment</h2>
+      <ul>
+        <li>☀️ Q1: Token launch + website blessing</li>
+        <li>🌙 Q2: Listings on DEX + Karma NFT collection</li>
+        <li>🔥 Q3: Community meditation events & partnerships</li>
+        <li>🌈 Q4: The Great Awakening — BuddhaBless on every wallet</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="fade-in">
+    <div class="content-box">
+      <h2>👥 The Team Behind the Blessing</h2>
+      <ul>
+        <li>🧘‍♂️ Master SatoshiPeace — Founder & Zen Developer</li>
+        <li>🌸 Miss CryptoKarma — Head of Marketing & Vibes</li>
+        <li>🔥 MonkChain — Blockchain Monk & Smart Contract Guru</li>
+        <li>💫 The Community — Everyone spreading good crypto karma</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 <strong>BuddhaBless Coin</strong> · “Buddha bless this coin — and your bags.” 💰🕉️  
+    <br><br>
+    <a href="#">Join Telegram</a> | <a href="#">Follow on X</a> | <a href="#">Whitepaper</a>
+  </footer>
+
+  <script>
+    // Fade-in on scroll animation
+    const elements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+    elements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
